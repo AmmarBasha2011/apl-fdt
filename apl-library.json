@@ -1,20 +1,20 @@
 {
-  "name": "fdt",
-  "package": "fdt",
-  "version": "1.0.0",
-  "title": "مكتبة fdt — مكتبة fdt للغة APL للغة APL",
-  "description": "مكتبة fdt للغة APL. كلمات عربية للغة APL تلف حزمة fdt.",
-  "entry": "fdt_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fdt"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fdt"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fdt"
+ "name": "fdt",
+ "package": "fdt",
+ "version": "1.0.0",
+ "title": "مكتبة fdt للغة APL",
+ "description": "مكتبة fdt للغة APL. كلمات عربية للغة APL تلف حزمة fdt.",
+ "entry": "fdt_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fdt"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fdt"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fdt"
 }
