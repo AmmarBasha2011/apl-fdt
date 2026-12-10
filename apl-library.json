@@ -3,7 +3,7 @@
  "package": "fdt",
  "version": "1.0.0",
  "title": "مكتبة fdt للغة APL",
- "description": "مكتبة fdt للغة APL. كلمات عربية للغة APL تلف حزمة fdt.",
+ "description": "بناء شجرة الأجهزة المسطّحة بأسماء عربية: إضافة العناصر والوسوم.",
  "entry": "fdt_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
